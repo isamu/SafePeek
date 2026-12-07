@@ -2,19 +2,19 @@
   "webappanalyzer": {
     "url": "https://github.com/enthec/webappanalyzer.git",
     "license": "GPL-3.0",
-    "commit": "eea872af449e207e055398f7369d11ee48c8ea03",
-    "date": "2026-09-16T09:11:59+02:00"
+    "commit": "9948b9c03c5af51d77c5db040f0d9302e3288000",
+    "date": "2026-12-07T11:33:36+01:00"
   },
   "retire": {
     "url": "https://github.com/RetireJS/retire.js.git",
     "license": "Apache-2.0",
-    "commit": "5bbb7874493864b64794cfad8afc5e0021a6f5cb",
-    "date": "2026-09-29T10:03:15+02:00"
+    "commit": "cc92ca3b0ce2a4dc7b994441985b0e95ea5bb8e1",
+    "date": "2026-12-07T10:13:58+02:00"
   },
   "publicSuffixes": {
     "url": "https://github.com/publicsuffix/list.git",
     "license": "MPL-2.0",
-    "commit": "a179a48c465e818cfd8d626691cb317985da87fb",
-    "date": "2026-09-24T15:26:24+02:00"
+    "commit": "f28627ad3c98a51859b832beaf45185a3da651ff",
+    "date": "2026-12-07T12:28:54+01:00"
   }
 }
